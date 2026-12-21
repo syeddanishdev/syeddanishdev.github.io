@@ -41,21 +41,6 @@ test.describe('mobile navigation', () => {
     });
 });
 
-test.describe('phone reveal', () => {
-    test('reveals a dialable number on click', async ({ page }) => {
-        await openHome(page);
-        await page.getByRole('button', { name: 'Reveal phone number' }).click();
-        await expect(page.getByRole('link', { name: '(removed)' })).toHaveAttribute('href', 'tel:+1(removed)');
-    });
-
-    test('reveals the number from the keyboard', async ({ page }) => {
-        await openHome(page);
-        await page.getByRole('button', { name: 'Reveal phone number' }).focus();
-        await page.keyboard.press('Enter');
-        await expect(page.locator('#phoneDisplay')).toHaveText('(removed)');
-    });
-});
-
 test.describe('hero terminal', () => {
     test('shows the full run immediately for reduced-motion users', async ({ page }) => {
         await openHome(page);

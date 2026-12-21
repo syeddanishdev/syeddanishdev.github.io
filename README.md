@@ -1,6 +1,6 @@
 # Danish Ali
-**QA Engineer | Manual & Automation | CI/CD | AI-Assisted Test Automation**
-Pickering, ON, Canada (GTA) • (removed) • syeddanishdev@gmail.com
+**QA Engineer · SDET**
+Pickering, ON, Canada (GTA) • syeddanishdev@gmail.com
 [linkedin.com/in/syeddanishdev](https://linkedin.com/in/syeddanishdev) • [github.com/syeddanishdev](https://github.com/syeddanishdev)
 
 Download PDF → [DanishAli_Resume.pdf](./DanishAli_Resume.pdf)
@@ -8,7 +8,7 @@ Download PDF → [DanishAli_Resume.pdf](./DanishAli_Resume.pdf)
 ![Profile views](https://komarev.com/ghpvc/?username=syeddanishdev&color=brightgreen)
 
 ### Profile
-QA Engineer with 9+ years across SaaS, gaming, telecom, and research. Currently a Quality Assurance Analyst at Statflo, owning a Playwright/TypeScript suite (regression pass rate 34% → 100%), GitHub Actions pipelines, and Allure + Slack reporting. Previously reduced post-release issues by 25% at ServiceTitan and cut regression time by up to 50%. 3x published VR/UX researcher (QoMEX 2020).
+QA Engineer with experience across SaaS, gaming, telecom, and research. Currently a Quality Assurance Analyst at Statflo, owning a Playwright/TypeScript suite (regression pass rate 34% → 100%), GitHub Actions pipelines, and Allure + Slack reporting. Previously reduced post-release issues by 25% at ServiceTitan and cut regression time by up to 50%. 3x published VR/UX researcher (QoMEX 2020).
 
 ### Technical Skills
 - Automation: Playwright (expert), TypeScript, AI test generation (Gemini 1.5 Flash), Appium
@@ -84,7 +84,7 @@ Languages: English (native), German (basic)
 ### How this site is tested
 This portfolio is covered by its own Playwright suite, run by [Site tests](.github/workflows/site-tests.yml) on every push and nightly:
 
-- **Interactions:** theme toggle, mobile menu, phone reveal, hero terminal, live CI status panel, bug hunt game
+- **Interactions:** theme toggle, mobile menu, hero terminal, live CI status panel, bug hunt game
 - **Accessibility:** axe-core WCAG 2.1 A/AA scans in dark, light, and bug-hunt modes
 - **Visual regression:** full-page screenshots at desktop and mobile widths
 - **Links:** every internal anchor and external link must resolve
